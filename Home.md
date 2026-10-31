@@ -1,5 +1,3 @@
-# 🏠 Home
-
 **Скрипты**
 - [Partial Replay](Partial-Replay)
 - [Smart File Organizer](Smart-File-Organizer)
