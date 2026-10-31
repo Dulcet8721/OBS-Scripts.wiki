@@ -1,4 +1,4 @@
-# 🏠 [Home](Home)
+# 🏠 Home
 
 **Скрипты**
 - [Partial Replay](Partial-Replay)
