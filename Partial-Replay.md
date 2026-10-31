@@ -10,7 +10,7 @@
 
 Все параметры находятся в меню **Инструменты → Скрипты → Partial Replay**.
 
-![Partial Replay](images/Partial Replay.png)
+![Partial Replay](images/Partial-Replay.png)
 
 > Длительность дополнительного буфера не может быть больше или равна длительности основного буфера повтора OBS.
 
