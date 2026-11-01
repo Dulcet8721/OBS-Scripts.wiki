@@ -19,7 +19,7 @@
 
 Скрипт регистрирует одну горячую клавишу.
 Чтобы начать пользоваться переключением OBS UI достаточно просто назначить горячую клавишу.  
-![Toggle-OBS-UI-Hotkeys](images/Toggle-OBS-UI-Hotkeys.png)
+![Toggle-OBS-UI-Hotkeys](images/Toggle-OBS-UI-Hotkeys1.png)
 
 ---
 
