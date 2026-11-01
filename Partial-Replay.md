@@ -25,7 +25,7 @@
 
 Скрипт регистрирует три горячие клавиши - по одной на каждый буфер.  
 Чтобы начать пользоваться частичными буферами достаточно просто запустить основной буфер повтора OBS и назначить горячие клавиши для сохранения буферов.
-![Partial-Replay-Hotkeys](imsges/Partial-Replay-Hotkeys.png)
+![Partial-Replay-Hotkeys](images/Partial-Replay-Hotkeys.png)
 
 ---
 
