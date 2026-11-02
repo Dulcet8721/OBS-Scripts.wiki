@@ -6,7 +6,7 @@
 
 ## Настройки скрипта
 
-Все параметры находятся в меню **Сервис → Скрипты → Smart File Organizer.lua**.
+Все параметры находятся в меню **Сервис → Скрипты →** `Smart File Organizer.lua`.
 
 ![Smart-File-Organizer](images/Smart-File-Organizer.png)
 
@@ -29,7 +29,7 @@
 
 ## Интеграция с другими скриптами
 
-**Smart File Organizer** имеет интеграции с другими моими скриптами: [Partial Replay](Partial-Replay) и [Notifier](Notifier).
+`Smart File Organizer` имеет интеграции с другими моими скриптами: [Partial Replay](Partial-Replay) и [Notifier](Notifier).
 
 Подробнее о том, как скрипты работают вместе, читайте на странице [Интеграция скриптов](Интеграция-скриптов).
 
