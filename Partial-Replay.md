@@ -6,7 +6,7 @@
 
 ## Настройки скрипта
 
-Все параметры находятся в меню **Сервис → Скрипты → Partial Replay.lua**.
+Все параметры находятся в меню **Сервис → Скрипты →** `Partial Replay.lua`.
 
 ![Partial-Replay](images/Partial-Replay.png)
 * **Включить частичный повтор** - Мастер выключатель частичных повторов.  
@@ -42,7 +42,7 @@
 
 ## Интеграция с другими скриптами
 
-**Partial Replay** имеет интеграции с другими моими скриптами: [Smart File Organizer](Smart-File-Organizer) и [Notifier](Notifier)  
+`Partial Replay` имеет интеграции с другими моими скриптами: [Smart File Organizer](Smart-File-Organizer) и [Notifier](Notifier)  
 
 Подробнее о том, как скрипты работают вместе, читайте на странице [Интеграция скриптов](Интеграция-скриптов).
 
