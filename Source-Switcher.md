@@ -6,7 +6,7 @@
 
 ## Настройки скрипта
 
-Все параметры находятся в меню **Сервис → Скрипты → Source Switcher.lua**.
+Все параметры находятся в меню **Сервис → Скрипты →** `Source Switcher.lua`.
 
 ![Source-Switcher](images/Source-Switcher.png)
 
