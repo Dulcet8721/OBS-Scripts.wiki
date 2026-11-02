@@ -41,7 +41,7 @@
 
 ## Интеграция с другими скриптами
 
-**Notifier** имеет интеграции с другими моими скриптами: [Partial Replay](Partial-Replay) и [Smart File Organizer](Smart-File-Organizer).
+`Notifier` имеет интеграции с другими моими скриптами: [Partial Replay](Partial-Replay) и [Smart File Organizer](Smart-File-Organizer).
 
 Подробнее о том, как скрипты работают вместе, читайте на странице [Интеграция скриптов](Интеграция-скриптов).
 
