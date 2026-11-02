@@ -6,7 +6,7 @@
 
 ## Настройки скрипта
 
-Все параметры находятся в меню **Сервис → Скрипты → External FFmpeg Compress.lua**.
+Все параметры находятся в меню **Сервис → Скрипты →** `External FFmpeg Compress.lua`.
 
 ![External-FFmpeg-Compress](images/External-FFmpeg-Compress.png)
 
