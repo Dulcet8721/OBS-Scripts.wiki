@@ -9,3 +9,4 @@
 
 **Справочники**
 * [Интеграция скриптов](Интеграция-скриптов)
+* [Отличия Partial Replay и Trim Replay](Отличия-Partial-Replay-и-Trim-Replay)
