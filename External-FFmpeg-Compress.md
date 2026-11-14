@@ -34,7 +34,7 @@
 1. Перейдите на страницу сборок: [https://www.gyan.dev/ffmpeg/builds](https://www.gyan.dev/ffmpeg/builds)
 2. В разделе `latest git master branch build` скачайте архив `ffmpeg-git-essentials.7z`.
 3. Внутри `.7z`-архива найдите папку `bin`.
-4. Скопируйте только `ffmpeg.exe` и поместите его рядом с файлом скрипта `External FFmpeg Compress.lua` в одну папку.
+4. Скопируйте `ffmpeg.exe` и поместите его рядом с файлом скрипта `External FFmpeg Compress.lua` в одну папку. Либо поместите `ffmpeg.exe` в любое другое удобное место, но в таком случае придется вручную указать путь к исполняемому файлу через настройки скрипта.
 
 ---
 
