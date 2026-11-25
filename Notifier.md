@@ -1,4 +1,4 @@
-Скрипт отображает визуальные уведомления и воспроизводит звук при сохранении файлов OBS (записей, повторов, скриншотов), частичных повторов из [Partial Replay](Partial-Replay.md), клипов из [Trim Replay](Trim-Replay.md) и при завершении сжатия видеофайлов через [External FFmpeg Compress](External-FFmpeg-Compress.md).
+Скрипт отображает визуальные уведомления и воспроизводит звук при сохранении файлов OBS (записей, повторов, скриншотов), частичных повторов из [Partial Replay](Partial-Replay), клипов из [Trim Replay](Trim-Replay) и при завершении сжатия видеофайлов через [External FFmpeg Compress](External-FFmpeg-Compress).
 
 **Требования:** OBS Studio 29.0.0+, ОС Windows.
 
@@ -51,8 +51,8 @@
 
 ## Интеграция с другими скриптами
 
-`Notifier` имеет интеграции с другими моими скриптами: [Partial Replay](Partial-Replay.md), [Trim Replay](Trim-Replay.md), [Smart File Organizer](Smart-File-Organizer.md) и [External FFmpeg Compress](External-FFmpeg-Compress.md).
+`Notifier` имеет интеграции с другими моими скриптами: [Partial Replay](Partial-Replay), [Trim Replay](Trim-Replay), [Smart File Organizer](Smart-File-Organizer) и [External FFmpeg Compress](External-FFmpeg-Compress).
 
-Подробнее о том, как скрипты работают вместе, читайте на странице [Интеграция скриптов](Интеграция-скриптов.md).
+Подробнее о том, как скрипты работают вместе, читайте на странице [Интеграция скриптов](Интеграция-скриптов).
 
 ---
